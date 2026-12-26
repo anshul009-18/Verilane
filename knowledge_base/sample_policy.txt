@@ -1,0 +1,9 @@
+SYNTHETIC DEMO POLICY
+
+Payments: If a card payment failed, wait 30 minutes and retry. A pending charge from a failed payment is released by the bank.
+
+Delivery: If a package delivery is delayed, check the tracking link. Support can open a courier enquiry after 5 business days.
+
+Account access: If your account is locked, reset the password from the login page. The lock clears after 15 minutes.
+
+Refunds: Refund requests are reviewed by a support agent within 3 business days.

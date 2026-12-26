@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+python-multipart
+httpx
+pytest
+streamlit
+pandas
+pypdf
+alembic
+psycopg[binary]
